@@ -88,7 +88,7 @@ ae2f_MAC((
 	}
 
 	/** flt0::exp */
-	exp += (c_flt0_bias) - (c_flt1_bias);
+	exp += ae2f_static_cast(sz_t, (c_flt0_bias) - (c_flt1_bias));
 
 	/** exp stored. */
 	_ae2fnum_int_cast(sz_t
