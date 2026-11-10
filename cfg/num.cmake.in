@@ -1,0 +1,8 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+include(CMakePackageConfigHelpers)
+include("${CMAKE_CURRENT_LIST_DIR}/ae2f-numTargets.cmake")
+
+find_dependency(Pat REQUIRED)
+link_libraires(ae2f::Pat)
