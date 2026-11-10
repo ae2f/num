@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
 
+enable_testing()
+
 # Set this source directory as the tree root for project.
 set(ae2f_ProjRoot ${CMAKE_CURRENT_SOURCE_DIR} CACHE STRING "Tree root for project")
 set(ae2f_BinRoot ${CMAKE_CURRENT_BINARY_DIR} CACHE STRING "Tree root for project")
@@ -42,3 +44,4 @@ target_include_directories(
 
 ae2f_CoreTestTentVerbose(ae2f-num ./test/dummy/)
 ae2f_CoreTestTentVerbose(ae2f-num ./test/int/)
+ae2f_CoreTestTentVerbose(ae2f-num ./test/flt/)

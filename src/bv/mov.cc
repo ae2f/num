@@ -25,9 +25,9 @@ ae2f_MAC((sz_t, e0_t, e1_t, c_num_bits, c_off_dst, c_off_src, )) ae2fnum_bv_mov2
 		)
 {
 	for((idx) = (c_num_bits); (idx) --> 0; ) {
-		(r)[ae2fnum_bv_arr_idx_elm(e0_t, (idx) + (c_off_dst))] =
-			ae2fnum_bv_arr_set(e0_t, r, (idx) + (c_off_dst)
-					, ae2fnum_bv_arr_get(e1_t, rd, (idx) + (c_off_src)));
+		(r)[ae2fnum_bv_arr_idx_elm(sz_t, e0_t, (idx) + (c_off_dst))] =
+			ae2fnum_bv_arr_set(sz_t, e0_t, r, (idx) + (c_off_dst)
+					, ae2fnum_bv_arr_get(sz_t, e1_t, rd, (idx) + (c_off_src)));
 	}
 }
 
@@ -41,8 +41,8 @@ ae2f_MAC((sz_t, e0_t, c_num_bits, c_off_dst, )) ae2fnum_bv_memset(
 		sz_t&		idx
 		) {
 	for((idx) = (c_num_bits); (idx) --> 0; ) {
-		(r)[ae2fnum_bv_arr_idx_elm(e0_t, (idx) + (c_off_dst))] =
-			ae2fnum_bv_arr_set(e0_t, r, (idx) + (c_off_dst)
+		(r)[ae2fnum_bv_arr_idx_elm(sz_t, e0_t, (idx) + (c_off_dst))] =
+			ae2fnum_bv_arr_set(sz_t, e0_t, r, (idx) + (c_off_dst)
 					, c);
 	}
 }
