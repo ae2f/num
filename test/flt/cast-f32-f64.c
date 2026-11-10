@@ -19,13 +19,15 @@ int main(void) {
 			/* src: float  */ , unsigned, 23,  8,  127,  255, 1, 0
 			, dst, src, idx, exp);
 
-	/* Expected double 1.0: exp=1023 at bits 52..62 */
-	/* bit 52 is in word 1 (bit 20 of word 1 if 32-bit words) */
-	unsigned expected_exp_word = 1023u << (52 - 32);  /* 1023 << 20 */
-	int ok = (dst[1] == expected_exp_word) && (dst[0] == 0) && (dst[2] == 0);
+	{
+		/* Expected double 1.0: exp=1023 at bits 52..62 */
+		/* bit 52 is in word 1 (bit 20 of word 1 if 32-bit words) */
+		unsigned expected_exp_word = 1023u << (52 - 32);  /* 1023 << 20 */
+		int ok = (dst[1] == expected_exp_word) && (dst[0] == 0) && (dst[2] == 0);
 
-	printf("flt->dbl 1.0: dst[0]=0x%x dst[1]=0x%x %s\n",
-			dst[0], dst[1], ok ? "OK" : "FAIL");
-	return !ok;
+		printf("flt->dbl 1.0: dst[0]=0x%x dst[1]=0x%x %s\n",
+				dst[0], dst[1], ok ? "OK" : "FAIL");
+		return !ok;
+	}
 }
 

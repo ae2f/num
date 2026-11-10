@@ -20,11 +20,13 @@ int main(void) {
 			, unsigned, 23, 8, 127, 255, 1, 0
 			, dst, src, idx, exp);
 
-	/* Expect same bits in dst[0] */
-	int ok = (dst[0] == src[0]);
-	printf("same-format 1.0: src=0x%x dst=0x%x %s\n",
-			src[0], dst[0], ok ? "OK" : "FAIL");
+	{
+		/* Expect same bits in dst[0] */
+		int ok = (dst[0] == src[0]);
+		printf("same-format 1.0: src=0x%x dst=0x%x %s\n",
+				src[0], dst[0], ok ? "OK" : "FAIL");
 
-	return !ok;
+		return !ok;
+	}
 }
 

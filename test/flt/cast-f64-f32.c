@@ -19,11 +19,13 @@ int main(void) {
 			/* src: double */ , unsigned, 52, 11, 1023, 2047, 1, 0
 			, dst, src, idx, exp);
 
-	/* Expected float 1.0: exp=127 at bits 23..30 */
-	unsigned expected = 127u << 23;
-	int ok = (dst[0] == expected);
+	{
+		/* Expected float 1.0: exp=127 at bits 23..30 */
+		unsigned expected = 127u << 23;
+		int ok = (dst[0] == expected);
 
-	printf("dbl->flt 1.0: dst=0x%x expected=0x%x %s\n",
-			dst[0], expected, ok ? "OK" : "FAIL");
-	return !ok;
+		printf("dbl->flt 1.0: dst=0x%x expected=0x%x %s\n",
+				dst[0], expected, ok ? "OK" : "FAIL");
+		return !ok;
+	}
 }
