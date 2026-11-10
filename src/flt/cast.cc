@@ -96,14 +96,6 @@ ae2f_MAC((
 			, sz_t, sizeof(exp) << 3, 0, 0
 			, r0, &exp, idx);
 
-	/** mantissa: both fields are fractions, so keep the most significant
-	 * bits and truncate the rest. the old code copied the low bits, which
-	 * is only correct when both mantissas have the same width. */
-	_ae2fnum_bv_memset(
-			sz_t, e0_t
-			, (c_flt0_man), (c_flt0_off)
-			, r0, 0, idx);
-
 	_ae2fnum_bv_mov(
 			sz_t, e0_t, e1_t
 			, ((c_flt0_man) < (c_flt1_man)
