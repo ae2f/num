@@ -5,7 +5,7 @@ int main(void);
 
 int main(void) {
 	char src = -2;
-	short dst[2];
+	short dst[2] = {0,};
 	unsigned idx;
 
 	_ae2fnum_int_cast(

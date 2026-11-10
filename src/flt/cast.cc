@@ -53,6 +53,8 @@ ae2f_MAC((
 			, e1_t, c_flt1_sign, 0, (c_flt1_off) + (c_flt1_man) + (c_flt1_exp)
 			, r0, rd1, idx);
 
+	exp = 0;
+
 	_ae2fnum_int_cast(
 			sz_t
 			, sz_t, (sizeof(exp) << 3), 0, 0
