@@ -4,7 +4,7 @@
 #include <ae2f/pat/macrofunc.h>
 #include <ae2f/num/bv/get-set.h>
 
-#if	!__ae2f_MACRO_GENERATED
+#if	!_ae2f_MACRO_GENERATED
 #include <ae2f-num-impl/defs.hh>
 #include <ae2f-num-impl/bv/get-set.hh>
 

@@ -5,7 +5,7 @@
 #include <ae2f/num/int/get-sign.h>
 #include <.ae2f/num/bv/mov.h>
 
-#if	!__ae2f_MACRO_GENERATED
+#if	!_ae2f_MACRO_GENERATED
 #include <ae2f-num-impl/defs.hh>
 #include <ae2f-num-impl/bv/mov.hh>
 #include <ae2f-num-impl/bv/get-set.hh>
