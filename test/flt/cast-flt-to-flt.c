@@ -17,8 +17,12 @@ int main(void) {
 	_ae2fnum_flt_cast(
 			cast_flt_to_flt
 			, unsigned
-			, unsigned, 23, 8, 127, 255, 1, 0, 0
-			, unsigned, 23, 8, 127, 255, 1, 0, 0
+			, _ae2fnum_flt_cast_dec_ieee
+			, _ae2fnum_flt_cast_enc_nan_ieee
+			, _ae2fnum_flt_cast_enc_inf_ieee
+			, _ae2fnum_flt_cast_enc_fin_ieee
+			, unsigned, 23, 8, 127, 255, 1, 0
+			, unsigned, 23, 8, 127, 255, 1, 0
 			, dst, src, idx, exp);
 
 	{

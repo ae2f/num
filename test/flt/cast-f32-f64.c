@@ -16,8 +16,12 @@ int main(void) {
 	_ae2fnum_flt_cast(
 			cast_f32_f64
 			, unsigned
-			/* dst: double */ , unsigned, 52, 11, 1023, 2047, 1, 0, 0
-			/* src: float  */ , unsigned, 23,  8,  127,  255, 1, 0, 0
+			, _ae2fnum_flt_cast_dec_ieee
+			, _ae2fnum_flt_cast_enc_nan_ieee
+			, _ae2fnum_flt_cast_enc_inf_ieee
+			, _ae2fnum_flt_cast_enc_fin_ieee
+			/* dst: double */ , unsigned, 52, 11, 1023, 2047, 1, 0
+			/* src: float  */ , unsigned, 23,  8,  127,  255, 1, 0
 			, dst, src, idx, exp);
 
 	{
