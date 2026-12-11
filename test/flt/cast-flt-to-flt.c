@@ -15,9 +15,10 @@ int main(void) {
 	src[0] = (127u << 23);
 
 	_ae2fnum_flt_cast(
-			unsigned
-			, unsigned, 23, 8, 127, 255, 1, 0
-			, unsigned, 23, 8, 127, 255, 1, 0
+			cast_flt_to_flt
+			, unsigned
+			, unsigned, 23, 8, 127, 255, 1, 0, 0
+			, unsigned, 23, 8, 127, 255, 1, 0, 0
 			, dst, src, idx, exp);
 
 	{

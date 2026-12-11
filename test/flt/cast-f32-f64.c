@@ -14,9 +14,10 @@ int main(void) {
 	src[0] = (127u << 23);
 
 	_ae2fnum_flt_cast(
-			unsigned
-			/* dst: double */ , unsigned, 52, 11, 1023, 2047, 1, 0
-			/* src: float  */ , unsigned, 23,  8,  127,  255, 1, 0
+			cast_f32_f64
+			, unsigned
+			/* dst: double */ , unsigned, 52, 11, 1023, 2047, 1, 0, 0
+			/* src: float  */ , unsigned, 23,  8,  127,  255, 1, 0, 0
 			, dst, src, idx, exp);
 
 	{
